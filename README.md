@@ -1,0 +1,2 @@
+# Amazon-Clone
+AMAZON CLONE USING HTML, CSS and JS
